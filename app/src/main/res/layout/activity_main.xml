@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Custom UI Component Library"
+            android:textColor="#333333"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Styled Button Examples"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Primary Button"
+            android:background="@drawable/bg_primary_button"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSecondary"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Secondary Button"
+            android:background="@drawable/bg_secondary_button"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnDanger"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Danger Button"
+            android:background="@drawable/bg_danger_buttonxml"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnToggleLoading"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Toggle Loading"
+            android:background="@drawable/bg_secondary_button"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Success Button"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSuccess"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Success Button"
+            android:background="@drawable/bg_success_button"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Warning Button"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnWarning"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Warning Button"
+            android:background="@drawable/bg_warning_button"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
